@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Care & Rescue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🐾 Animal Care & Rescue</h1>
+        <p>Free Awareness & Medical Help for Animals</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#help">Emergency Help</a>
+        <a href="#quotes">Quotes</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Protect Animals, Save Lives ❤️</h2>
+
+        <p>
+            This platform helps people find medical support
+            for injured animals and spread awareness.
+        </p>
+
+        <button onclick="showMessage()">
+            Join Awareness
+        </button>
+    </section>
+
+    <section id="about" class="card">
+        <h2>About Our Mission</h2>
+
+        <p>
+            Our mission is to provide free support and awareness
+            for animals. Users can report injured animals
+            and help rescue teams locate them quickly.
+        </p>
+    </section>
+
+    <section id="services" class="services">
+
+        <div class="service-box">
+            <h3>🐶 Animal Rescue</h3>
+            <p>Help injured street animals quickly.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>🏥 Medical Support</h3>
+            <p>Find nearby animal hospitals.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>📍 Live Location</h3>
+            <p>Share location where animals need help.</p>
+        </div>
+
+    </section>
+
+    <section id="help" class="card">
+
+        <h2>Emergency Animal Help</h2>
+
+        <input type="text"
+               id="animalType"
+               placeholder="Animal Type">
+
+        <input type="text"
+               id="location"
+               placeholder="Location of Animal">
+
+        <textarea id="problem"
+                  placeholder="Describe the problem"></textarea>
+
+        <button onclick="submitHelp()">
+            Send Help Request
+        </button>
+
+        <div id="output"></div>
+
+    </section>
+
+    <section id="quotes" class="quotes">
+
+        <h2>Quotes by Mahatma Gandhi</h2>
+
+        <blockquote>
+            “The greatness of a nation and its moral progress
+            can be judged by the way its animals are treated.”
+        </blockquote>
+
+        <blockquote>
+            “To my mind, the life of a lamb is no less precious
+            than that of a human being.”
+        </blockquote>
+
+    </section>
+
+    <footer>
+        <p>Made with ❤️ for Animal Protection</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5fff5;
+    color:#333;
+}
+
+header{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:#1f5f3f;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(to right,#98fb98,#90ee90);
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+button{
+    background:#2e8b57;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1f5f3f;
+}
+
+.card{
+    width:80%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.services{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin:40px;
+}
+
+.service-box{
+    background:white;
+    padding:25px;
+    width:250px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+textarea{
+    height:100px;
+}
+
+#output{
+    margin-top:20px;
+    font-weight:bold;
+    color:green;
+}
+
+.quotes{
+    background:#fff8dc;
+    padding:40px;
+    text-align:center;
+}
+
+blockquote{
+    margin:20px auto;
+    font-size:22px;
+    font-style:italic;
+    width:70%;
+}
+
+footer{
+    background:#1f5f3f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+    .hero h2{
+        font-size:28px;
+    }
+
+    .services{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:95%;
+    }
+}
